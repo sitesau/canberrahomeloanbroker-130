@@ -1,0 +1,29 @@
+{
+  "wheel_id": 1057,
+  "structure": "wheel",
+  "slug": "canberrahomeloanbroker-130",
+  "project": "mortgage-broker-canberra-local-options-compared-079e336462d04ce",
+  "parent_t1_ref": "canberrahomeloanbroker-165",
+  "node_role": "feeder",
+  "money_target": "canberrahomeloanbroker.com.au",
+  "primary_kw": "mortgage broker canberra local options compared",
+  "intended_url": "https://aumedia.neocities.org/mortgage-broker-canberra-local-options-compared-079e336462d04ce/",
+  "tier": "T2",
+  "writeback_nonce": "f471a150ac95966a",
+  "links": [
+    {
+      "target_url": "https://sites-e470-2.web.app/mortgage-broker-canberra-beginner-guide-6e7cf6d305e8184e1159e38/",
+      "anchor": "Mortgage Broker Canberra Beginner Guide: Beginner's Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    },
+    {
+      "target_url": "https://sitesau.github.io/canberrahomeloanbroker-129/",
+      "anchor": "the related guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "generic"
+    }
+  ]
+}
